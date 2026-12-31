@@ -1,0 +1,17 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment & scratch files (never commit to a public repo)
+.env
+.env.*
+!.env.example
+*.log
+*.bak
+*.tmp
+.local/
